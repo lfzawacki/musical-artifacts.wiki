@@ -1,1 +1,14 @@
-Welcome to the musical-artifacts wiki!
+Helping to catalogue, preserve and free the artifacts you need to produce music.
+
+* [About the project](http://musical-artifacts.com/info/about)
+
+* [How to contribute]()
+  * [Development]()
+  * [Translations]()
+  * [New Artifacts]()
+
+* [About open licenses]()
+
+* [About open formats]()
+
+
