@@ -7,6 +7,8 @@ Helping to catalogue, preserve and free the artifacts you need to produce music.
   * [[Translations]]
   * [[New Artifacts]]
 
+* [[About file hosting|File Hosting]]
+
 * [[About open licenses|Open Licenses]]
 
 * [[About open formats|Open Formats]]
