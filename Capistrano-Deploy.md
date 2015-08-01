@@ -1,5 +1,5 @@
 TODO
 
-== Example config.rb ==
+## Example config.rb
 
 TODO
