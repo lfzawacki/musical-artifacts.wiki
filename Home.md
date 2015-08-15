@@ -4,13 +4,13 @@ Helping to catalogue, preserve and free the artifacts you need to produce music.
 
 * [[How to contribute]]
   * [[Development]]
+  * [[Creating a new artifact]]
   * [[Translations]]
-  * [[New Artifacts]]
-
-* [[About file hosting|File Hosting]]
 
 * [[About open licenses|Open Licenses]]
 
 * [[About open formats|Open Formats]]
+
+* [[About file hosting|File Hosting]]
 
 
