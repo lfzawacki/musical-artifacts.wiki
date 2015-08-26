@@ -45,6 +45,8 @@ Link to the artifact's website, the author's page, images, videos or sounds that
 
 ## Tags / Software Tags / File Format
 
+The tag forms will auto-complete with pre-existing tags, try not to create new tags if a suitable one already exists.
+
 * Include keywords relating to the artifact as 'Tags'.
 * Include the name of applications with which this artifact can be used as 'Software Tags'
 * Include additional file formats in the 'File Format List' field, please note that the uploaded file's format will be automatically added.
