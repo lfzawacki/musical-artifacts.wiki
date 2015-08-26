@@ -13,21 +13,49 @@ This project does not aim to compete with other established platforms which work
   * [Freesound](https://www.freesound.org/), [ccMixter](http://ccmixter.org/): Sound samples and sound snippets
   * [Internet Archive](https://archive.org/): Large sample collections, entire musical compositions, recordings, websites, manuals, magazines, etc...
   * [Github](https://github.com), [Bitbucket](https://bitbucket.org/), [Gitlab](https://about.gitlab.com/): algorithms, software, source code
+  * Note: I'm accepting suggestions of further related projects for this section
 
 ## Registering a new artifact
 
-Resources can be registered in the new artifact page in '/artifacts/new' and currently need to be approved by an admin before they appear on the index.
+Resources can be registered in the new artifact page in ['/artifacts/new'](https://musical-artifacts.com/artifacts/new) and currently need to be approved by an admin before they appear on the index.
 
 ## Guidelines
 
-TODO: How to structure, license, give credit
+How to create a great artifact which will make your family and friends proud!
 
-### Useful data and meta-data
+## Description
 
-#### Tags
+Be descriptive in this section. What's inside? How's it used? Are there any caveats?
 
-#### Software
+You can use [Markdown](http://daringfireball.net/projects/markdown/syntax) syntax to pretty up this text and add links if you want. You can also link images, but if you prefer they can be included in the 'More Info' section.
 
-#### Mirrors
+## License
 
-#### More info pages
+* Read more about open licenses [here](Open-Licenses)
+* Use the 'Extra License Text' field to include extra info to the users.
+* [File an issue](https://github.com/lfzawacki/musical-artifacts/issues) if you have a suggestion of another license to include on the list.
+
+## Mirrors
+
+Include links to other places where the file can be downloaded, try to include a direct link to the file and preferably an HTTP download url (no proxies, no redirecting, no file sharing websites with waiting times).
+
+## More Info
+
+Link to the artifact's website, the author's page, images, videos or sounds that provide more information. Soundcloud, Youtube, Vimeo, mp3/wav/flac/ogg and image files will be expanded and show on the page.
+
+## Tags / Software Tags / File Format
+
+* Include keywords relating to the artifact as 'Tags'.
+* Include the name of applications with which this artifact can be used as 'Software Tags'
+* Include additional file formats in the 'File Format List' field, please note that the uploaded file's format will be automatically added.
+
+## Ownership and distribution
+
+You don't necessarily need to be the author of a file to register it, but please be aware that:
+
+  * Include the correct author's name in the form
+  * If the author hasn't specified a license it's 'Copyright' by default, you're free to ask the author if they'd like to use a better license like Creative Commons thought.
+  * If you want to upload the file, the original author should be OK with redistribution of his creation.
+  * Be sure to include a link to the original author's site in the 'More info Urls' section
+  * Pasting a link to download the files in the mirror section is usually ok but some authors are
+  * Images and sound files linked as 'More Info' will be hot linked and some authors may oppose to that. If you want a place to host these resources, get in touch.
