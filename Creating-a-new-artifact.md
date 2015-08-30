@@ -55,9 +55,9 @@ The tag forms will auto-complete with pre-existing tags, try not to create new t
 
 You don't necessarily need to be the author of a file to register it, but please be aware that:
 
-  * Include the correct author's name in the form
-  * If the author hasn't specified a license it's 'Copyright' by default, you're free to ask the author if they'd like to use a better license like Creative Commons thought.
+  * You should include the correct author's name in the form
+  * If the author hasn't specified a license it's 'Copyright' by default, you're free to ask the author if they'd like to use a better license like Creative Commons though.
   * If you want to upload the file, the original author should be OK with redistribution of his creation.
   * Be sure to include a link to the original author's site in the 'More info Urls' section
-  * Pasting a link to download the files in the mirror section is usually ok but some authors are
-  * Images and sound files linked as 'More Info' will be hot linked and some authors may oppose to that. If you want a place to host these resources, get in touch.
+  * Pasting a link to download the files in the mirror section is usually ok but some authors don't want you to even link directly to the files, they want people to visit their site.
+  * Images and sound files linked as 'More Info' will be hot linked and some authors may oppose to that. If you need a place to host these resources, get in touch with me.
