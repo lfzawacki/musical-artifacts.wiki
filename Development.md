@@ -1,3 +1,5 @@
+    TODO: lot's of content missing
+
 ## Setting up a development environment
 
 ### Dependencies
