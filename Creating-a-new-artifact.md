@@ -61,3 +61,9 @@ You don't necessarily need to be the author of a file to register it, but please
   * Be sure to include a link to the original author's site in the 'More info Urls' section
   * Pasting a link to download the files in the mirror section is usually ok but some authors don't want you to even link directly to the files, they want people to visit their site.
   * Images and sound files linked as 'More Info' will be hot linked and some authors may oppose to that. If you need a place to host these resources, get in touch with me.
+
+## Uploading files
+
+Be patient when uploading big files, it may take some time. A better uploader with progress report is on the way (take note, I said that Sep 10, 2015 :)
+
+If you'd like to add an artifact with a big file (> 50mb or something like that) you can get in touch directly so I can add it bypassing the web interface.
