@@ -1,6 +1,6 @@
 Helping to catalogue, preserve and free the artifacts you need to produce music.
 
-* [About the project](http://musical-artifacts.com/info/about)
+* [About the project](http://musical-artifacts.com/info/about): Musical Artifacts is a web application with the objective of helping musicians find, share and preserve the 'artifacts' that they use for producing their music. It also aims to be a __de facto__ guideline of how to best preserve these artifacts so that they're are useful to the biggest number of people possible.
 
 * [[How to contribute]]: You can help by creating new artifacts, reporting bugs, writing code or helping to translate the application to your language.
 
