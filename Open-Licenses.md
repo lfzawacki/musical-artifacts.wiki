@@ -1,4 +1,5 @@
-**Please note**: This guide has been produced by individuals who are not lawyers. Nothing in this page should be considered as legal advice. 
+**Please note**: `This guide has been produced by individuals who are not lawyers. Nothing in this page should be considered as legal advice. Also in Musical Artifacts, all licenses apply to the artifact files themselves and not to any piece of music or sound which might be produced from such files.`
+
 
 When sharing your work, it's important to let other people know which kinds of uses you allow them to make and a license can tell them that. Please have in mind that it will more fruitful to use a license as a guideline for the **user** of your work to do the right thing, e.g., credit you and mostly know that he won't have any trouble. As opposed to using a license as a list of things you want to prevent the user of doing, because we can't really do that unless you want to go to court and disparage the people that like your work.
 
