@@ -26,4 +26,9 @@ TODO: `Exlpain how to authenticate api calls and get a bigger access limit.`
 
 ### Sending data to the application
 
+
+#### File uploads
+
+#### Tags
+
 TODO
