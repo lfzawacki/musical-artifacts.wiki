@@ -22,7 +22,7 @@ TODO: `Explain public API limits.`
 
 ### Authenticated access
 
-TODO: `Exlpain how to authenticate api calls and get a bigger access limit.`
+TODO: `Explain how to authenticate api calls and get a bigger access limit.`
 
 ### Sending data to the application
 
