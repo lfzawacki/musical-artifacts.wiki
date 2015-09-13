@@ -6,7 +6,9 @@ The application URLS can be requested in `json` format for consumption by other 
 
     GET /artifacts.json?q=guitar # artifacts resulting of a search for 'guitar'
 
-Example output:
+If you need help creating a search query, just search for the relevant artifacts in the web UI and copy the URL and use it with `artifacts.json` instead of `artifacts`.
+
+##### Example search output:
 
     # GET /artifacts.json?q=guitar
 
@@ -40,7 +42,10 @@ Example output:
       file_hash: 'f91c691e94ada2f3c8b94823f0cd0342fd1b9f0cd48fce49d35a15baa2da971d',
       related: [ 79, 80, 1, 78, 82 ],
       license: 'public',
-      file: '/artifacts/115/D-Juntu_.gx'
+      file: '/artifacts/115/D-Juntu_.gx',
+      tags: [], # TODO: not implemented yet
+      app_tags: [], # TODO: not implemented yet
+      file_formats: [] # TODO: not implemented yet
     }
 
 ## Getting Software meta-data
