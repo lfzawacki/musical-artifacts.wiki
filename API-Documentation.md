@@ -11,16 +11,18 @@ Example output:
     # GET /artifacts.json?q=guitar
 
     [
-      { name: 'Presets for Stick Quintar / Guitar with low z pickup',
+      {
+        name: 'Presets for Stick Quintar / Guitar with low z pickup',
         author: 'Broomy',
-        file_hash: '233134ac1d5b9da250ee31ba984153bc42ec43158f51216e5f59212e94559519',
+        file_hash: '233134ac1d5b9da250ee31ba984153b...',
         file: '/artifacts/116/BroomTreble.gx',
         license: 'gpl',
         url: 'https://musical-artifacts.com/artifacts/116.json'
       },
-      { name: 'D-Juntu! Preset - Djent Preset',
+      {
+        name: 'D-Juntu! Preset - Djent Preset',
         author: 'Babis Kouvalis',
-        file_hash: 'f91c691e94ada2f3c8b94823f0cd0342fd1b9f0cd48fce49d35a15baa2da971d',
+        file_hash: 'f91c691e94ada2f3c8b94823f0cd0342...',
         file: '/artifacts/115/D-Juntu_.gx',
         license: 'public',
         url: 'https://musical-artifacts.com/artifacts/115.json'
