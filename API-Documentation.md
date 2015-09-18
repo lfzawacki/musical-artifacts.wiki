@@ -137,6 +137,71 @@ Like tags, you can skip the '.json' in the URL and filter via the 'q' parameter.
 
     # ["gx", "gig"]
 
+## Creating artifacts
+
+#### Authentication
+
+When using the json API, we can't use HTTP and cookie based login to authenticate users, so instead we use a scheme called [JWT](http://jwt.io/) or Json Web Tokens.
+
+This works in a few steps:
+
+##### Authenticate user and get a token
+
+    POST /api/auth_token
+      {"auth": { "email": "youremail", "password": "yourpassword" } }
+
+Here's an example with curl:
+
+    # posting the fields
+    curl https://musical-artifacts.com/api/auth_token -F 'auth[email]=peter@vandergra.af' -F 'auth[password]=12345678'
+
+    # or posting JSON data on the body
+    curl https://musical-artifacts.com/api/auth_token -d '{"auth": {"email": "peter@vandergra.af", "password": "12345678"}}' -H "Content-Type: application/json"
+
+The server will give you back a json token, here's a sample value:
+
+    {"jwt":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"}
+
+Store this value, because it will be used instead of the user email/password and is valid for one week (I'm open to changing this value).
+
+##### Using the token to create a new artifact
+
+    Authorization: bearer [jwt-token]
+    POST /artifacts.json
+      {"artifact": { "name": "artifact's name", "author": "author's name", ... } }
+
+To create a new artifact post to the `/artifacts.json` URL with the artifact's parameters. Include the `Authorization: bearer [jwt-token]` in the request, where `jwt-token` is the one you got on the previous step. Here's a curl example: 
+
+    curl -F "artifact[name]=The Door" -F "artifact[author]=Hammil" -F "artifact[license_id]=1" -F "artifact[file]=@The_Door.sf2" -F "artifact[tag_list]=soundfont" -H "Authorization: bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9" https://musical-artifacts.com/artifacts.json
+
+    # JSON Response (the same as if you had used a GET for the artifact's URL)
+    {
+      "id": 126, "name": "The Door", "tags": ["soundfont"],
+      ..., "file": "/artifacts/126/The_Door.sf2"
+    }
+
+##### Using the token to edit an artifact
+
+    Authorization: bearer jwt-token
+    PUT /artifacts/ID.json
+      {"artifact": { "name": "artifact's name", "author": "author's name", ... } }
+
+Just like creating an artifact, but this time you'll have to issue a `PUT` request to the artifact path, which can be constructed with it's `id` (it's the same URL used to access the single artifact). Here's a curl example:
+
+    curl -X PUT -F "artifact[author]=Peter Hammil" -F "artifact[tag_list]=soundfont, generator" -H "Authorization: bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9" https://musical-artifacts.com/artifacts/126.json 
+
+    # JSON Response (the same as if you had used a GET for the artifact's URL)
+    {
+      "id": 126, ... "author": "Peter Hammil",
+      "tags": ["soundfont", "generator"], ...
+    }
+
+Remember you can only edit artifacts which have been created by the current user which request the token.
+
+### Getting all artifacts belonging to a user
+
+TODO
+
 ## Limits
 
 The API is limited to 60 HTTP requests per minute. 
