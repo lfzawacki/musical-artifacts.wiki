@@ -162,7 +162,7 @@ The server will give you back a json token, here's a sample value:
 
     {"jwt":"eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9"}
 
-Store this value, because it will be used instead of the user email/password and is valid for one week (I'm open to changing this value).
+Store this value, because it will be used instead of the user email/password and is valid for one week (I'm open to changing this value to a bigger time frame).
 
 ##### Using the token to create a new artifact
 
@@ -197,6 +197,22 @@ Just like creating an artifact, but this time you'll have to issue a `PUT` reque
     }
 
 Remember you can only edit artifacts which have been created by the current user which request the token.
+
+##### Fields writable via the API
+
+The following fields can be populated via create or edit calls:
+
+  * name: a string
+  * description: a string
+  * author: a string
+  * file: a file
+  * more_info_urls: a list of comma separated URLs
+  * mirrors: a list of comma separated URLs
+  * software_list: a list of comma separated app names (use app search API call for values)
+  * tag_list: a list of comma separated tags (use tag search API call for values)
+  * file_format_list: a list of comma separated file formats (see the formats search API call for values)
+  * license_id: the ID for a license (see license API call to get values)
+  * extra_license_text: a string
 
 ### Getting all artifacts belonging to a user
 
