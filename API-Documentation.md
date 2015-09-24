@@ -177,7 +177,7 @@ To create a new artifact post to the `/artifacts.json` URL with the artifact's p
     # JSON Response (the same as if you had used a GET for the artifact's URL)
     {
       "id": 126, "name": "The Door", "tags": ["soundfont"],
-      ..., "file": "/artifacts/126/The_Door.sf2"
+      ..., "file": "/artifacts/126/The_Door.sf2", "owner": true
     }
 
 ##### Using the token to edit an artifact
@@ -193,7 +193,7 @@ Just like creating an artifact, but this time you'll have to issue a `PUT` reque
     # JSON Response (the same as if you had used a GET for the artifact's URL)
     {
       "id": 126, ... "author": "Peter Hammil",
-      "tags": ["soundfont", "generator"], ...
+      "tags": ["soundfont", "generator"], ..., "owner": true
     }
 
 Remember you can only edit artifacts which have been created by the current user which request the token.
@@ -216,7 +216,12 @@ The following fields can be populated via create or edit calls:
 
 ### Getting all artifacts belonging to a user
 
-TODO
+The path '/my_artifacts' will return a list of the artifacts owned by the currently logged user. This can also be used with API authentication to return this list as a json object.
+
+    Authorization: bearer jwt-token
+    GET /my_artifacts.json
+
+The response is the same as a GET to '/artifacts.json', but will return only the user artifacts.
 
 ## Limits
 
