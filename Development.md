@@ -11,13 +11,13 @@ This application is developed in Ubuntu, so these instructions apply to most Deb
 Install dependencies via `apt-get`:
 
     $ sudo apt-get install postgresql-server-dev-9.3 postgresql-contrib-9.3 \
-      git-core zlib1g-dev build-essential libreadline-dev libssl-dev 
+      git-core zlib1g-dev build-essential libreadline-dev libssl-dev curl
 
 #### Install Ruby 2.1.2
 
 I recommend installing [rbenv](https://github.com/sstephenson/rbenv#installation), with the optional step to install [ruby-build](https://github.com/sstephenson/ruby-build#readme). Then install ruby 2.1.2 like:
 
-    $ rbenv install ruby 2.1.2
+    $ rbenv install 2.1.2
 
 ## Checkout the project's code and install gems
 
