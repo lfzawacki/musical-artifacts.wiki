@@ -25,6 +25,7 @@ I recommend installing [rbenv](https://github.com/sstephenson/rbenv#installation
 
 Then go into the project directory and type:
 
+    $ gem install bundle
     $ bundle install
 
 ### Create and seed the database
