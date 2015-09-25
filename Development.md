@@ -34,7 +34,7 @@ First copy the example settings file:
 
     cp config/settings.yml.example config/settings.yml
 
-Then create a postgres database for development (using password and usernames defined in `config/database.yml`):
+Then create a postgres user and give him permission for development and testing databases (using password and usernames defined in `config/database.yml`):
 
     $ sudo su - postgres
     $ psql -c "create user musical_artifacts with password 'musical_artifacts';"
