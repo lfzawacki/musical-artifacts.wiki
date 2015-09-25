@@ -41,7 +41,7 @@ Then create a postgres user and give him permission for development and testing 
     $ psql -c "create database musical_artifacts_development owner musical_artifacts;"
     $ psql -c "create database musical_artifacts_test owner musical_artifacts;"
     $ psql -c "alter role musical_artifacts createrole createdb;"
-    $ create extension hstore;
+    $ psql -c "create extension hstore;"
 
 Then, let's create the database and seed it:
 
@@ -57,6 +57,14 @@ Then, let's create the database and seed it:
 To run tests type:
 
     bundle exec rake
+
+To run a single test file:
+
+    bundle exec m test/controllers/artifacts_controller_test.rb
+
+Or to run a single assertion, for example on line 35:
+
+    bundle exec m test/controllers/artifacts_controller_test.rb:35
 
 Before sending a patch or pull request remember to run the tests and add new ones.
 
