@@ -33,9 +33,19 @@ First copy the example settings file:
 
     cp config/settings.yml.example config/settings.yml
 
-Make some modifications in the file before seeding the database if you want. Then run:
+Then create a postgres database for development (using password and usernames defined in `config/database.yml`):
 
-    bundle exec rake db:reset
+    $ sudo su - postgres
+    $ psql -c "create user musical_artifacts with password 'musical_artifacts';"
+    $ psql -c "create database musical_artifacts_development owner musical_artifacts;"
+    $ psql -c "create database musical_artifacts_test owner musical_artifacts;"
+    $ psql -c "alter role musical_artifacts createrole createdb;"
+    $ create extension hstore;
+
+Then, let's create the database and seed it:
+
+    bundle exec rake db:create
+    bundle exec rake db:seed
 
 ### Run the server
 
