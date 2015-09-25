@@ -41,18 +41,24 @@ Then create a postgres user and give him permission for development and testing 
     $ psql -c "create database musical_artifacts_development owner musical_artifacts;"
     $ psql -c "create database musical_artifacts_test owner musical_artifacts;"
     $ psql -c "alter role musical_artifacts createrole createdb;"
-    $ psql -c "create extension hstore;"
+    $ psql template1 -c "create extension hstore;"
+
+Don't forget to set local access permissions to trust in `pg_hba.conf` ( see [here](http://www.postgresql.org/docs/9.3/static/auth-methods.html))
 
 Then, let's create the database and seed it:
 
     bundle exec rake db:create
-    bundle exec rake db:seed
+    bundle exec rake db:reset
 
 ### Run the server
 
     bundle exec rails s
 
 ## Tests
+
+First prepare the database:
+
+    bundle exec rake db:reset RAILS_ENV=test
 
 To run tests type:
 
