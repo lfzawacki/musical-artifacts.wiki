@@ -23,7 +23,7 @@ I recommend installing [rbenv](https://github.com/sstephenson/rbenv#installation
 
     $ git clone https://github.com/lfzawacki/musical-artifacts.git
 
-Then go into the project directory and type:
+Then go into the project directory and type, this may take some time:
 
     $ gem install bundle
     $ bundle install
