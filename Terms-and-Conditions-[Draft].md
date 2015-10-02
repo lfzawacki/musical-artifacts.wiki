@@ -1,4 +1,4 @@
-This page is a __draft__ of the Musical Artifacts terms and conditions
+This page is a __draft__ of the Musical Artifacts terms and conditions. Discussion at https://github.com/lfzawacki/musical-artifacts/issues/8
 
 ### Content contributed to the site
 
