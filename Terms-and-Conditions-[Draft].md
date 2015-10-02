@@ -2,7 +2,12 @@ This page is a __draft__ of the Musical Artifacts terms and conditions. Discussi
 
 ### Content contributed to the site
 
+Content submitted by users on the website is licensed under the [Creative Commons — Attribution-ShareAlike 4.0 International — CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) License.
+
+_include a local copy of https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt ?_
+
 ### The difference between the site's license and artifacts' license
+
 
 ### About the site using cookies
 
