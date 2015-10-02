@@ -8,4 +8,8 @@ This page is a __draft__ of the Musical Artifacts terms and conditions. Discussi
 
 ### About the site giving no warranty on the files
 
+Content on the website is submitted by users. The website may contain links to other websites, resources or computer programs of interest. However, once you have used these links to leave the website, you should note that musical-artifacts does not have any control over that other website. Therefore, musical-artifacts owners cannot be responsible for the protection and privacy of any information which you provide whilst visiting such sites, or potential malicious software distributed through them. You should exercise caution and look at the privacy statement applicable to the website in question, take appropriate measures to keep your computer secure, and check the legitimacy of downloaded files.
+
+
 ### About the site having no responsibility for the mirrors
+
