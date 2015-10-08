@@ -4,7 +4,7 @@ This page is a __draft__ of the Musical Artifacts terms and conditions. Discussi
 
 By accessing and using Musical Artifacts, you accept and agree to be bound by the terms and provision of this Agreement. **Any participation in this service will constitute acceptance of this Agreement. If you do not agree to abide by the above, please do not use this service**.
 
-### Privacy Policy and Data Collection
+### Privacy Policy and Data Collection Clause
 
 User accounts created on the site are identified only by an email address. This data will only be used to the extent that it's needed to operate the service and will not be shared with third parties under any circumstance.
 
