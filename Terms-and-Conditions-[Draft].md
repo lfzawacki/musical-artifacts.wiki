@@ -8,7 +8,7 @@ By accessing and using Musical Artifacts, you accept and agree to be bound by th
 
 User accounts created on the site are identified only by an email address. This data will only be used to the extent that it's needed to operate the service and will not be shared with third parties under any circumstance.
 
-When you visit Musical Artifacts, the pages that you look at and a short text file called a cookie, are downloaded to your computer. A cookie is used to store small amounts of information and is used as part of the login process on the Site. The cookie does not contain personal details. Depending on the browser that you use, you can set your preferences to block/ refuse cookies, and/ or notify you before they are placed.
+When you visit Musical Artifacts, the pages that you look at and a short text file called a cookie, are downloaded to your computer. A cookie is used to store small amounts of information and is used as part of the login process and traffic analysis for the Site. The cookie does not contain personal details. Depending on the browser that you use, you can set your preferences to block/ refuse cookies, and/ or notify you before they are placed.
 
 Musical Artifact reserves the right collect access information, e.g IP addresses, sent by the users when accessing the Site. This data is anonymized and collected for traffic analysis purposes only. We respect the visitors' browsers "DoNotTrack" setting and if it's configured we'll not collect any access data.
 
