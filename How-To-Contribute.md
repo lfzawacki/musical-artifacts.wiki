@@ -2,7 +2,8 @@
 
 [[Creating a new artifact]]: How to contribute by registering free pre-sets, libraries, samples patches, etc...
 
-[[Development]]: Tips for developers wanting to contribute code. Ruby, Rails, HTML, CSS and Javascript
+
+[[Development]]: Tips for developers wanting to contribute code. Ruby, Rails, HTML, CSS and Javascript. There's a list of [issues on github](https://github.com/lfzawacki/musical-artifacts/issues) and a more informal one on [this board](https://trello.com/b/ExTElvLv/musical-artifacts).
 
 [[Translations]]: How to translate the application to your own language (TODO)
 
