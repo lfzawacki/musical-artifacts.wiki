@@ -1,5 +1,3 @@
-#### Ways to contribute to the application
-
 [[Creating a new artifact]]: How to contribute by registering free pre-sets, libraries, samples patches, etc...
 
 **Document already existing artifacts**: There are a lot of different resources already available on the internet, but not yet registered on the site. One of the best things you can do to contribute is finding them and registering following the advice in the [[Creating a new artifact]] page. If you need a list of files to start with check the __Potential Artifacts__ on the [issue board](https://trello.com/b/ExTElvLv/musical-artifacts) .
