@@ -8,7 +8,7 @@ By accessing and using Musical Artifacts, you accept and agree to be bound by th
 
 User accounts created on the site are identified only by an email address. This data will only be used to the extent that it's needed to operate the service and will not be shared with third parties under any circumstance.
 
-When you visit Musical Artifacts, the pages that you look at and a short text file called a cookie, are downloaded to your computer. A cookie is used to store small amounts of information and is used as part of the login process and traffic analysis for the Site. The cookie does not contain personal details. Depending on the browser that you use, you can set your preferences to block/ refuse cookies, and/ or notify you before they are placed.
+When you visit Musical Artifacts, the pages that you look at and a short text file called a cookie, are downloaded to your computer. Cookies are used to store small amounts of information and is used as part of the login process, translation and traffic analysis for the Site. The cookies do not contain personal details. Depending on the browser that you use, you can set your preferences to block/ refuse cookies, and/ or notify you before they are placed.
 
 Musical Artifact reserves the right collect access information, e.g IP addresses, sent by the users when accessing the Site. This data is anonymized and collected for traffic analysis purposes only. We respect the visitors' browsers "DoNotTrack" setting and if it's configured we'll not collect any access data.
 
@@ -17,8 +17,6 @@ If you want to opt-out from this information collection you can do it by accessi
 ### Content clause
 
 Content submitted by users of the website, referred to as "artifacts", is licensed under the [Creative Commons — Attribution-ShareAlike 4.0 International — CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) License. This license extends to the meta-data associated with a specific file on the Site (e.g: title, description, hyper-links, ...), but not to the files themselves which have their authorship and licensing explicitly declared their respective pages on the Site.
-
-_include a local copy of https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt ?_
 
 ### Accuracy and Warranty Clause
 
@@ -32,4 +30,4 @@ We reserve the right to terminate user accounts without cause or notice, which m
 
 ### Change of Provisions Clause
 
-Musical Artifacts reserves the right to change these conditions from time to time as it sees fit and your continued use of the site will signify your acceptance of any adjustment to these terms. If there are any changes to our privacy policy, we will announce that these changes have been made on our . If there are any changes in how we use our site users' data, notification by email will be made to those affected by the change. Any changes to our privacy policy will be posted on our site 30 days prior to these changes taking place. You are therefore advised to re-read this statement on a regular basis.
+Musical Artifacts reserves the right to change these conditions from time to time as it sees fit and your continued use of the site will signify your acceptance of any adjustment to these terms. You are therefore advised to re-read this statement on a regular basis. If there are any changes in how we use our site users' data, notification by email will be made to those affected by the change.
