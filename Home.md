@@ -9,3 +9,5 @@ Helping to catalogue, preserve and free the artifacts you need to produce music.
 * [[About open formats|Open Formats]]: Choosing the best file formats to distribute your files.
 
 * [[About file hosting|File Hosting]]: Tips on how to host/mirror your own files so that they stay accessible forever.
+
+* **Website Data Package**: Want to download all the files on the website as one big package? [Here it is](https://data.musical-artifacts.com/)!
