@@ -10,4 +10,6 @@ Helping to catalogue, preserve and free the artifacts you need to produce music.
 
 * [[About file hosting|File Hosting]]: Tips on how to host/mirror your own files so that they stay accessible forever.
 
-* **Website Data Package**: Want to download all the files on the website as one big package? [Here it is](https://data.musical-artifacts.com/)!
+* **Website Data**: All the files and databases collected as part of the Musical Artifacts project can be downloaded from: <https://data.musical-artifacts.com>. There you'll find a database of all the artifacts, all the uploaded files as well as a json representation of all the data.
+
+There's also [repository](https://github.com/nodiscc/musical-artifacts-data) for this json data if you like this kind of stuff.
