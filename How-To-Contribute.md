@@ -2,7 +2,7 @@
 
 This page will tell you how to contribute by registering free pre-sets, libraries, samples patches, etc...
 
-Even if you don't have things you'd like to share yourself, there are a lot of different free resources already available on the internet. One of the best things you can do to contribute is finding them and follow the advice in the [[Creating a new artifact]] page to register them. If you need a list of files to start with check the '__Potential Artifacts__' card on the [issue board](https://trello.com/b/ExTElvLv/musical-artifacts) .
+Even if you don't have things you'd like to share yourself, there are a lot of different free resources already available on the internet. One of the best things you can do to contribute is to find them and follow the advice in the [[Creating a new artifact]] page to register them. If you need a list of files to start with check the '__Potential Artifacts__' card on the [issue board](https://trello.com/b/ExTElvLv/musical-artifacts) .
 
 #### [[Development]]
 
