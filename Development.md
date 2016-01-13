@@ -11,7 +11,8 @@ This application is developed in Ubuntu, so these instructions apply to most Deb
 Install dependencies via `apt-get`:
 
     $ sudo apt-get install postgresql-server-dev-9.3 postgresql-contrib-9.3 \
-      git-core zlib1g-dev build-essential libreadline-dev libssl-dev curl nodejs
+      git-core zlib1g-dev build-essential libreadline-dev libssl-dev curl nodejs \
+      redis-server awesfx 
 
 #### Install Ruby 2.1.2
 
