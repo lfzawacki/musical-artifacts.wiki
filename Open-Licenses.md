@@ -17,9 +17,14 @@ When sharing your work, it's important to let other people know which kinds of u
 
 ## Appropriate Licenses for Artifacts
 
-`Note: under construction, need help`
+### Free/Libre/Open (FLO) licenses
 
-  * [Creative Commons](https://creativecommons.org/licenses/): Attribution, commercial/non-commercial, share-alike
+  * [GNU GPL or other free software licenses](https://www.gnu.org/licenses/license-list.html)
+  * Creative Commons CC0, CC BY, or CC BY-SA See [CreativeCommons.org/choose](https://creativecommons.org/choose)
+
+### Non-FLO licenses
+
+Anything that blocks sharing or use is discouraged, but we do include such items. These non-free terms include All Rights Reserved and Creative Commons licenses that say "no" i.e. the NC or ND clauses. For more, see [creativecommons.org/freeworks](https://creativecommons.org/freeworks)
 
 ## References
 
