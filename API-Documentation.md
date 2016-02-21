@@ -1,6 +1,10 @@
-The Musical Artifacts API aim to make it possible to integrate the files and metadata collected by the site inside others sites, software and mobile apps which could benefit from the presets, configuration files and sound libraries hosted and catalogued on our server.
+The Musical Artifacts API aims to make it possible to integrate the files and metadata collected by the website inside others sites, software and mobile apps which could benefit from the presets, configuration files and sound libraries hosted and catalogued on our server.
 
-For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples).
+The API consists of JSON endpoints for the artifacts which expose the useful data and file urls publicly in an easily consumable format. It also includes support for cookie-less authentication via the [JWT](http://jwt.io/) standard and the editing and creation of artifacts via POST requests.
+
+Here follows a quick explanation of each of the API functions with HTTP pseudo-code examples and actual API calls using the `curl` command application. These can be easily translated to other HTTP libraries or language bindings of your preference.
+
+For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples). 
 
 ## Searching artifacts
 
