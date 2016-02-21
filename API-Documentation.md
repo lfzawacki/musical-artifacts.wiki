@@ -2,7 +2,7 @@ The Musical Artifacts API aims to make it possible to integrate the files and me
 
 The API consists of JSON endpoints for the artifacts which expose the useful data and file urls publicly in an easily consumable format. It also includes support for cookie-less authentication via the [JWT](http://jwt.io/) standard and the editing and creation of artifacts via POST requests.
 
-Here follows a quick explanation of each of the API functions with HTTP pseudo-code examples and actual API calls using the `curl` command application. These can be easily translated to other HTTP libraries or language bindings of your preference.
+Here follows a quick explanation of each of the API functions with HTTP pseudo-code examples and actual API calls using the `curl` command line application. These can be easily translated to other HTTP libraries or language bindings of your preference.
 
 For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples). 
 
