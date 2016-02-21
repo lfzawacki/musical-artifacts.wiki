@@ -1,3 +1,7 @@
+The Musical Artifacts API aim to make it possible to integrate the files and metadata collected by the site inside others sites, software and mobile apps which could benefit from the presets, configuration files and sound libraries hosted and catalogued on our server.
+
+For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples).
+
 ## Searching artifacts
 
 The application URLS can be requested in `json` format for consumption by other applications. Some examples:
