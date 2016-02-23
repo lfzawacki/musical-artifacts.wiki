@@ -49,15 +49,17 @@ If you need help creating a search query, just search for the relevant artifacts
       "description": "Here is a preset I made for Djent-ChugChug sounds! I hope you like it!",
       "author": "Babis Kouvalis",
       "file_hash": "f91c691e94ada2f3c8b94823f0cd0342fd1b9f0cd48fce49d35a15baa2da971d",
-      "related": [ 79, 80, 1, 78, 82 ],
+      "related": [120, 83, 251, 114, 104],
       "license": "public",
-      "tags": [ "djent", "guitar", "chug" ],
-      "apps": [ "guitarix" ],
-      "formats": [ "gx" ],
+      "tags": ["djent", "chug", "guitar"],
+      "apps": ["guitarix"],
+      "formats": ["gx"],
       "mirrors": [],
       "more_info": ["https://youtu.be/JRRFaSC7WPY"],
-      "download_count": 28,
-      "file": "/artifacts/115/D-Juntu_.gx"
+      "favorite_count": 2,
+      "url": "https://musical-artifacts.com/artifacts/115.json",
+      "download_count": 218,
+      "file": "https://musical-artifacts.com/artifacts/115/D-Juntu_.gx"
     }
 
 ## Getting metadata for searches
