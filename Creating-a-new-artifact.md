@@ -12,7 +12,7 @@ This project does not aim to compete with other established platforms which work
 
   * [Freesound](https://www.freesound.org/), [ccMixter](http://ccmixter.org/): Sound samples and sound snippets
   * [Internet Archive](https://archive.org/): Large sample collections, entire musical compositions, recordings, websites, manuals, magazines, etc...
-  * [Musescore](https://musescore.com/sheetmusic): Sheet Music
+  * [Musescore](https://musescore.com/sheetmusic), [Tuxguitar Community](http://community.tuxguitar.com.ar/) : Sheet Music and Guitar Tabs
   * [Github](https://github.com), [Bitbucket](https://bitbucket.org/), [Gitlab](https://about.gitlab.com/): algorithms, software, source code
   * Note: I'm accepting suggestions of further related projects for this section
 
