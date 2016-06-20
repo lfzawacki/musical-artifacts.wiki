@@ -6,7 +6,7 @@ In the Guitarix interface, the preset section has a button called 'Online'. Clic
 
 ## Hydrogen
 
-NOTE: User Hydrogen 0.9.6 for best results.
+NOTE: Use Hydrogen 0.9.6 for best results.
 
 Just open Hydrogen, go into 'Import Library' add this URL as a source: https://musical-artifacts.com/hydrogen_drumkits.xml
 
