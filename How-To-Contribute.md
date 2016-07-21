@@ -6,6 +6,10 @@ This page will tell you how to contribute by registering free pre-sets, librarie
 
 This page has tips for developers wanting to contribute code. Ruby, Rails, HTML, CSS and Javascript. There's a list of [issues on github](https://github.com/lfzawacki/musical-artifacts/issues) and a more informal one on [this board](https://trello.com/b/ExTElvLv/musical-artifacts).
 
+#### [[Donations]]
+
+You can [[Donations|donate]] to help with the project's hosting costs and to accelerate the development of new features.
+
 #### [[Translations]]
 
 How to translate the application to your own language
