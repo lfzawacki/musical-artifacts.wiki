@@ -8,7 +8,7 @@ This page has tips for developers wanting to contribute code. Ruby, Rails, HTML,
 
 #### [[Donations]]
 
-You can [[Donations|donate]] to help with the project's hosting costs and to accelerate the development of new features.
+You can [[donate|Donations]] to help with the project's hosting costs and to accelerate the development of new features.
 
 #### [[Translations]]
 
