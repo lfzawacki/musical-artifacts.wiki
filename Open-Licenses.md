@@ -5,8 +5,8 @@ When sharing your work, it's important to let other people know which kinds of u
 
 ### So remember:
 
-  * Licenses are effective at helping good intentioned people who **use** you work to do the right thing. Credit you, link to your work, share alike, etc...
-  * Licenses are not very effective at preventing people from using your work however they want (but you could try)
+  * Licenses are effective at helping good intentioned people who **use** your work to do the right thing. Credit you, link to your work, share alike, etc...
+  * Licenses are not very effective at preventing people from using your work however they want (but you could try...)
 
 ## Why use an open license
 
