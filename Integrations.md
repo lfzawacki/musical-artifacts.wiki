@@ -4,9 +4,15 @@ List of software/websites which integrate the Musical Artifact files via [API](h
 
 In the Guitarix interface, the preset section has a button called 'Online'. Clicking it will open a custom interface where you can download presets and sound banks directly into your Guitarix.
 
+### Uploading your own Guitarix preset
+
+If you want to upload your own Guitarix presets you just need to create a normal artifact and upload a plain `.gx` file. Your guitarix banks and presets are normally found in `~/.config/guitarix/banks/`. You can also drag and drop the bank from the Guitarix GUI directly into the upload form in some modern browsers.
+
+![drag and drop](https://musical-artifacts.com/uploads/static/wiki/drag_guitarix.png)
+
 ## Hydrogen
 
-NOTE: Use Hydrogen 0.9.6 for best results.
+NOTE: Use Hydrogen 0.9.6 or newer for best results.
 
 Just open Hydrogen, go into 'Import Library' add this URL as a source: https://musical-artifacts.com/hydrogen_drumkits.xml
 
@@ -16,4 +22,10 @@ After you update the list you should see 100+ hydrogen drum kits. These include:
 * Drumkits from SlackerMedia Linux Multimedia Sprint
 * A few other random ones
 
-Contributions are welcome, drumkits added to https://musical-artifacts.com/ with `apps=hydrogen` and a valid `.h2drumkit` file will automatically show up in the list.
+### Uploading your own Hydrogen Drumkits
+
+Contributions are welcome, drumkits added to https://musical-artifacts.com/ with `apps=hydrogen` and a valid `.h2drumkit` file or URL in the mirror section will automatically show up in the list.
+
+### Patterns and songs
+
+COMING SOON
