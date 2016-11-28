@@ -12,7 +12,7 @@ If you want to upload your own Guitarix presets you just need to create a normal
 
 ## Hydrogen
 
-NOTE: Use Hydrogen 0.9.6 or newer for best results.
+NOTE: Use Hydrogen 0.9.7 or newer for best results.
 
 Just open Hydrogen, go into 'Import Library' add this URL as a source: https://musical-artifacts.com/hydrogen_drumkits.xml
 
@@ -24,7 +24,7 @@ After you update the list you should see 100+ hydrogen drum kits. These include:
 
 ### Uploading your own Hydrogen Drumkits
 
-Contributions are welcome, drumkits added to https://musical-artifacts.com/ with `apps=hydrogen` and a valid `.h2drumkit` file or URL in the mirror section will automatically show up in the list.
+Contributions are welcome, drumkits added to https://musical-artifacts.com/ with `apps=hydrogen` and a valid `.h2drumkit` uploaded file or an URL in the mirror section will automatically show up in the list.
 
 ### Patterns and songs
 
