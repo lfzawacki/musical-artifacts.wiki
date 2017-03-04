@@ -28,4 +28,4 @@ Contributions are welcome, drumkits added to https://musical-artifacts.com/ with
 
 ### Patterns and songs
 
-COMING SOON
+Pattern files (`.h2pattern`) and song files (`.h2song`) can also be be uploaded and will show up in Hydrogen's interface near the bottom of the drumkit list. 
