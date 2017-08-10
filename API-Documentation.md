@@ -4,7 +4,7 @@ The API consists of JSON endpoints for the artifacts which expose the useful dat
 
 Here follows a quick explanation of each of the API functions with HTTP pseudo-code examples and actual API calls using the `curl` command line application. These can be easily translated to other HTTP libraries or language bindings of your preference.
 
-For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples). 
+For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples) and the [integrations page](https://github.com/lfzawacki/musical-artifacts/wiki/Integrations).
 
 ## Searching artifacts
 
