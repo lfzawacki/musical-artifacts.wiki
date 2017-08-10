@@ -10,6 +10,10 @@ If you want to upload your own Guitarix presets you just need to create a normal
 
 ![drag and drop](https://musical-artifacts.com/uploads/static/wiki/drag_guitarix.png)
 
+#### Guitarix code for reference
+
+<https://sourceforge.net/p/guitarix/git/ci/3e81b5221ac04825ea83b3919f191babbf6bda3a/tree/trunk/src/gx_head/gui/gx_preset_window.cpp>
+
 ## Hydrogen
 
 NOTE: Use Hydrogen 0.9.7 or newer for best results.
