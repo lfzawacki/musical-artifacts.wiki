@@ -6,6 +6,7 @@ Websites and projects on the which have the same or similar objectives as Musica
   * <http://www.digipres.org/>
   * <http://www.openairlib.net/about>
   * <http://opsound.org/info/about/>
+  * [Audiobombs](http://audiobombs.com/faq)
   * [The Internet Archive](https://archive.org/)
   * [CC Mixter](http://ccmixter.org/)
   * [Freesound](https://www.freesound.org/)
