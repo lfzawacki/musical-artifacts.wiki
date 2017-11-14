@@ -6,7 +6,7 @@ This application is developed in Ubuntu, so these instructions apply to most Deb
 
 ### Dependencies
 
-    rails4.2 ruby2.1.2 postrgresql >= 9.3 postrgresql-contrib >= 9.3
+    rails4.2 ruby2.4.2 postrgresql >= 9.3 postrgresql-contrib >= 9.3
 
 Install dependencies via `apt-get`:
 
@@ -14,11 +14,11 @@ Install dependencies via `apt-get`:
       git-core zlib1g-dev build-essential libreadline-dev libssl-dev curl nodejs \
       redis-server awesfx 
 
-#### Install Ruby 2.1.2
+#### Install Ruby 2.4.2
 
-I recommend installing [rbenv](https://github.com/sstephenson/rbenv#installation), with the optional step to install [ruby-build](https://github.com/sstephenson/ruby-build#readme). Then install ruby 2.1.2 like:
+I recommend installing [rbenv](https://github.com/sstephenson/rbenv#installation), with the optional step to install [ruby-build](https://github.com/sstephenson/ruby-build#readme). Then install ruby 2.4.2 like:
 
-    $ rbenv install 2.1.2
+    $ rbenv install 2.4.2
 
 ## Checkout the project's code and install gems
 
