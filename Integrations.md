@@ -33,3 +33,14 @@ Contributions are welcome, drumkits added to https://musical-artifacts.com/ with
 ### Patterns and songs
 
 Pattern files (`.h2pattern`) and song files (`.h2song`) can also be be uploaded and will show up in Hydrogen's interface near the bottom of the drumkit list. 
+
+### Filtering only freely licensed files
+
+You can use one of these two URLs to get a feed with only freely licensed files:
+
+* https://musical-artifacts.com/hydrogen_drumkits.xml?free=true
+* https://musical-artifacts.com/hydrogen_drumkits.xml?license=free
+
+## Zynthian
+
+Files hosted on Musical Artifacts can be downloaded directly via the [Zynthian web configuration](https://discourse.zynthian.org/t/musical-artifacts-for-the-zynthian-community/957)
