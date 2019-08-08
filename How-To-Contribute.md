@@ -1,4 +1,4 @@
-Join our [Slack Channel](https://musical-artifacts.slack.com/)!
+Join our [Telegram Channel](https://t.me/musartifacts)!
 
 #### [[Creating a new artifact]]
 
