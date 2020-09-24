@@ -1,4 +1,16 @@
-    TODO: lot's of content missing
+# Using docker for development
+
+Install the latest docker and docker-compose versions for your system. Then run:
+
+    $ docker-compose up
+
+Next you'll only need to create the database with:
+
+    $ docker exec -it musiscal-artifacts_web_1 bundle exec rake db:create
+
+Now the app will be running in `localhost:3000`
+
+# Using the old method on a Linux system
 
 ## Setting up a development environment
 
@@ -55,7 +67,7 @@ Then, let's create the database and seed it:
 
     bundle exec rails s
 
-## Tests
+# Running tests
 
 First prepare the database:
 
