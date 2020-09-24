@@ -6,7 +6,7 @@ Install the latest docker and docker-compose versions for your system. Then run:
 
 Next you'll only need to create the database with:
 
-    $ docker exec -it musiscal-artifacts_web_1 bundle exec rake db:create
+    $ docker exec -it musical-artifacts_web_1 bundle exec rake db:create
 
 Now the app will be running in `localhost:3000`
 
