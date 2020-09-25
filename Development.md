@@ -1,8 +1,27 @@
 # Using docker for development
 
+Use the sample file `config/database.yml.docker`, like this:
+
+    $ cp config/database.yml.docker config/database.yml
+
+Use the settings.yml and secrets.yml file samples contained in config:
+
+    $ cp config/settings.yml.example config/settings.yml
+    $ cp config/secrets.yml.example config/secrets.yml
+
 Install the latest docker and docker-compose versions for your system. Then run:
 
     $ docker-compose up
+
+## Docker env variables
+
+### RAILS_ENV
+
+Todo: Only run using docker in development mode for now
+
+### DEVISE_SECRET_KEY
+
+### 
 
 Next you'll only need to create the database with:
 
