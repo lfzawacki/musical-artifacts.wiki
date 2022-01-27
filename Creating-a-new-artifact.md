@@ -36,7 +36,7 @@ You can use [Markdown](http://daringfireball.net/projects/markdown/syntax) synta
 * Use the 'Extra License Text' field to include extra info to the users.
 * Edit the licenses wiki page or [File an issue](https://github.com/lfzawacki/musical-artifacts/issues) if you have a suggestion of another license to include on the list.
 
-Warning: NO NOT CHOOSE A WRONG LICENSE OF IGNORE LICENSE FIELD IF YOUR ARTIFACT IS NOT ORIGINAL!
+Warning: NO NOT CHOOSE A WRONG LICENSE OR IGNORE LICENSE FIELD IF YOUR ARTIFACT IS NOT ORIGINAL!
 
 #### Mirrors
 
