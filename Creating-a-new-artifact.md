@@ -36,6 +36,8 @@ You can use [Markdown](http://daringfireball.net/projects/markdown/syntax) synta
 * Use the 'Extra License Text' field to include extra info to the users.
 * Edit the licenses wiki page or [File an issue](https://github.com/lfzawacki/musical-artifacts/issues) if you have a suggestion of another license to include on the list.
 
+Warning: NO NOT CHOOSE A WRONG LICENSE OF IGNORE LICENSE FIELD IF YOUR ARTIFACT IS NOT ORIGINAL!
+
 #### Mirrors
 
 Include links to other places where the file can be downloaded, try to include a direct link to the file and preferably an HTTP download url (no proxies, no redirecting, no file sharing websites with waiting times). See [this wiki page](https://github.com/lfzawacki/musical-artifacts/wiki/File-Hosting) for tips on hosting mirrored files.
