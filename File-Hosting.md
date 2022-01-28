@@ -17,3 +17,4 @@ Let's say you have some files you've created and would like to share with the wo
   * Put the files somewhere where they can't be crawled by search engines or indexed by the Internet Archive, e.g., file lockers, Dropbox, Google Drive...
   * Upload anything non-free materials and mark with free licenses, as this is take for parasitizing copyrighted stuff
   * Ignore license field, causes license misleading (Default is CC-BY 3.0)
+  * Select a wrong license if your artifact is not original
