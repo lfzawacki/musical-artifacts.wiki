@@ -11,10 +11,11 @@
   * **tar** is okay when you have multiple files
   * **zip**, **rar** are okay because even thought they're proprietary they're widely available and implemented in open source software 
   * **tar.gz** , **tar.xz** , **.lzma** are good because they're open formats but they tend to be less available in some systems *cof* windows *cof*, so use with care.
+  * **7z** is fine, as it's a 7-Zip format, which is Free and Open Source
 
 **Note**: If you want to share only **one** file, try to avoid compressing it. Even if it would save a few MB, a non-compressed file will make life easier for users or people trying to integrate the file via API.
 
-### Sounfonts
+### Soundfonts
 
  * **.gig** is good
  * **.sfz** is good
