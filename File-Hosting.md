@@ -15,6 +15,6 @@ Let's say you have some files you've created and would like to share with the wo
   * Require user logins or registrations to download the file
   * Use File Lockers like Mega, Mediafire, uploaded.to, Baidu, etc. Why? These kinds of files end up deleted after some time, and generally are not served over plain HTTP, e.g., they require redirects and wait times.
   * Put the files somewhere where they can't be crawled by search engines or indexed by the Internet Archive, e.g., file lockers, Dropbox, Google Drive...
-  * Upload anything non-free materials and mark with free licenses, as it's mistaken as parasitizing copyrighted stuff
+  * Upload anything non-free materials and mark with free licenses, as it's mistaken as parasitizing copyrighted stuff (especially commercial/paid products)
   * Ignore license field, causes license misleading (Default is CC-BY 3.0)
-  * Select a wrong license if your artifact is not original
+  * Select a wrong license if your artifact is not original, as it's license violation
