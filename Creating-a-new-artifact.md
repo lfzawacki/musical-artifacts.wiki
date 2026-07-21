@@ -69,7 +69,7 @@ You don't necessarily need to be the author of a file to register it, but please
 
 Be patient when uploading big files, it may take some time. A better uploader with progress report is on the way (take note, I said that Sep 10, 2015 :)
 
-If you'd like to add an artifact with a big file (> 50mb or something like that) you can get in touch directly so I can add it bypassing the web interface.
+If you'd like to add an artifact with a big file (> 50mb or something like that; Max filesize is 100MB) you can get in touch directly so I can add it bypassing the web interface.
 
 #### Integrations
 
