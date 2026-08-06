@@ -206,7 +206,7 @@ Just like creating an artifact, but this time you'll have to issue a `PUT` reque
       "tags": ["soundfont", "generator"], ..., "owner": true
     }
 
-Remember you can only edit artifacts which have been created by the current user which request the token.
+Remember you can only edit artifacts which have been created by the current user which requested the token.
 
 ##### Fields writable via the API
 
@@ -226,13 +226,12 @@ The following fields can be populated via create or edit calls:
 
 ### Getting all artifacts belonging to a user
 
-The path '/my_artifacts' will return a list of the artifacts owned by the currently logged user. This can also be used with API authentication to return this list as a json object.
+The path '/user/artifacts' and '/user/favorites' will return a list of the artifacts owned by the currently logged user and their favorited artifacts respectively. This can also be used with API authentication to return this list as a json object.
 
     Authorization: bearer jwt-token
-    GET /my_artifacts.json
+    GET /user/artifacts.json
 
-The response is the same as a GET to '/artifacts.json', but will return only the user artifacts.
+    Authorization: bearer jwt-token
+    GET /user/favorites.json
 
-## Limits
-
-The API is limited to 60 HTTP requests per minute. 
+The responses are the same as a GET to '/artifacts.json', but will return only the user's artifacts.
