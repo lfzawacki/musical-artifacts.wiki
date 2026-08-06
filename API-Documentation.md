@@ -6,6 +6,29 @@ Here follows a quick explanation of each of the API functions with HTTP pseudo-c
 
 For implementation examples and ideas see the [Musical Artifacts API examples repository](https://github.com/lfzawacki/musical-artifacts-api-examples) and the [integrations page](https://github.com/lfzawacki/musical-artifacts/wiki/Integrations).
 
+## Accessing a single artifact
+
+    GET /artifacts/115.json
+
+    {
+      "id": 115,
+      "name": "D-Juntu! Preset - Djent Preset",
+      "description": "Here is a preset I made for Djent-ChugChug sounds! I hope you like it!",
+      "author": "Babis Kouvalis",
+      "file_hash": "f91c691e94ada2f3c8b94823f0cd0342fd1b9f0cd48fce49d35a15baa2da971d",
+      "related": [120, 83, 251, 114, 104],
+      "license": "public",
+      "tags": ["djent", "chug", "guitar"],
+      "apps": ["guitarix"],
+      "formats": ["gx"],
+      "mirrors": [],
+      "more_info": ["https://youtu.be/JRRFaSC7WPY"],
+      "favorite_count": 2,
+      "url": "https://musical-artifacts.com/artifacts/115.json",
+      "download_count": 218,
+      "file": "https://musical-artifacts.com/artifacts/115/D-Juntu_.gx"
+    }
+
 ## Searching artifacts
 
 The application URLS can be requested in `json` format for consumption by other applications. Some examples:
@@ -39,28 +62,58 @@ If you need help creating a search query, just search for the relevant artifacts
       }
     ]
 
-## Accessing a single artifact
+## Paginating search results
 
-    GET /artifacts/115.json
+Search responses include pagination information in HTTP response headers, following the same style used by GitHub and GitLab. The JSON response body remains a plain array, so existing clients continue to work without changes.
 
-    {
-      "id": 115,
-      "name": "D-Juntu! Preset - Djent Preset",
-      "description": "Here is a preset I made for Djent-ChugChug sounds! I hope you like it!",
-      "author": "Babis Kouvalis",
-      "file_hash": "f91c691e94ada2f3c8b94823f0cd0342fd1b9f0cd48fce49d35a15baa2da971d",
-      "related": [120, 83, 251, 114, 104],
-      "license": "public",
-      "tags": ["djent", "chug", "guitar"],
-      "apps": ["guitarix"],
-      "formats": ["gx"],
-      "mirrors": [],
-      "more_info": ["https://youtu.be/JRRFaSC7WPY"],
-      "favorite_count": 2,
-      "url": "https://musical-artifacts.com/artifacts/115.json",
-      "download_count": 218,
-      "file": "https://musical-artifacts.com/artifacts/115/D-Juntu_.gx"
-    }
+```
+GET /artifacts.json?q=guitar&page=1
+```
+
+##### Response headers
+
+```http
+X-Total: 42
+X-Total-Pages: 3
+X-Per-Page: 20
+Link: <https://musical-artifacts.com/artifacts.json?q=guitar&page=2>; rel="next", <https://musical-artifacts.com/artifacts.json?q=guitar&page=3>; rel="last"
+```
+
+##### Pagination headers reference
+
+| Header | Description |
+|--------|-------------|
+| `X-Total` | Total number of artifacts matching the search |
+| `X-Total-Pages` | Total number of pages available |
+| `X-Per-Page` | Number of artifacts per page |
+| `Link` | RFC 5988 web linking — contains `rel="first"`, `rel="prev"`, `rel="next"`, and `rel="last"` URLs for navigation |
+
+##### Navigating pages
+
+Use the `page` query parameter to request a specific page. The `Link` header provides ready-to-use URLs for each direction:
+
+```
+# First page
+GET /artifacts.json?page=1
+
+# Second page
+GET /artifacts.json?page=2
+
+# Last page
+GET /artifacts.json?page=3
+```
+
+All search filter parameters (`q`, `tags`, `apps`, `formats`, `license`, `order`, `asc`) are preserved in the `Link` header URLs, so you can follow `rel="next"` without reconstructing the query.
+
+The `rel="prev"` link is omitted on the first page and `rel="next"` is omitted on the last page.
+
+##### Example with curl
+
+```
+curl -i "https://musical-artifacts.com/artifacts.json?q=guitar&page=1"
+```
+
+The `-i` flag includes response headers, which is how the API clients should read the pagination values.
 
 ## Getting metadata for searches
 
